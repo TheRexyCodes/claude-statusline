@@ -1,0 +1,12 @@
+{
+  "name": "claude-statusline",
+  "version": "0.1.0",
+  "description": "A two-column Claude Code status line: dir + git on the left, context window % and 5h/7d rate-limit budgets on the right.",
+  "author": {
+    "name": "so-rexy",
+    "url": "https://github.com/so-rexy"
+  },
+  "homepage": "https://github.com/TheRexyCodes/claude-statusline",
+  "repository": "https://github.com/TheRexyCodes/claude-statusline",
+  "keywords": ["statusline", "rate-limits", "context-window", "git"]
+}

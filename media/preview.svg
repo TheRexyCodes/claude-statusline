@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 96" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1d23"/>
+      <stop offset="1" stop-color="#15171c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- terminal chrome -->
+  <rect x="0" y="0" width="1100" height="96" rx="10" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1100" height="22" rx="10" fill="#252830"/>
+  <rect x="0" y="14" width="1100" height="8" fill="#252830"/>
+  <circle cx="16" cy="11" r="5" fill="#ff5f56"/>
+  <circle cx="32" cy="11" r="5" fill="#ffbd2e"/>
+  <circle cx="48" cy="11" r="5" fill="#27c93f"/>
+  <text x="550" y="15" fill="#7a808a" font-size="11" text-anchor="middle">claude — fish — 110×24</text>
+
+  <!-- prompt line above -->
+  <text x="20" y="46" fill="#7a808a">$ claude</text>
+
+  <!-- status line: left side -->
+  <!-- dir name (cyan bold) -->
+  <text x="20" y="74" fill="#56c2c5" font-weight="700">claude-statusline</text>
+  <text x="172" y="74" fill="#7a808a"> on </text>
+  <!-- git glyph + branch (magenta bold) -->
+  <text x="206" y="74" fill="#d670d6" font-weight="700">  main</text>
+  <text x="266" y="74" fill="#d670d6" font-weight="700">[</text>
+  <text x="272" y="74" fill="#d670d6" font-weight="700">*3+1</text>
+  <text x="306" y="74" fill="#d670d6" font-weight="700">]</text>
+
+  <!-- status line: right side -->
+  <!-- ctx (green at 42% — under 50%) -->
+  <text x="430" y="74" fill="#7dd87a" font-weight="700">ctx:42% (84k/200k)</text>
+  <!-- 5h budget (grey at 31%) -->
+  <text x="618" y="74" fill="#b5bac3">5h:31% (2h 13m)</text>
+  <!-- 7d budget (grey at 18%) -->
+  <text x="780" y="74" fill="#b5bac3">7d:18% (4d 6h)</text>
+
+  <!-- caption -->
+  <text x="20" y="90" fill="#56606a" font-size="11">left: dir + git    ·    right: context window + Claude.ai rate-limit budgets</text>
+</svg>

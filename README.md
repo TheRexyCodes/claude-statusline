@@ -2,10 +2,7 @@
 
 A two-column [Claude Code](https://docs.claude.com/en/docs/claude-code) status line.
 
-```
-mingos on   main[*3+1]              ctx:42% (84k/200k)  5h:31% (2h 15m)  7d:18% (4d 6h)
-└────────── left ──────────┘        └───────────────────── right ─────────────────────┘
-```
+![claude-statusline preview](./media/preview.svg)
 
 - **Left** — current directory + git branch with a glyph; `*N` modified files, `+N` untracked.
 - **Right** — context window % (green / yellow / red at 50% / 80%), then your Claude.ai 5-hour and 7-day rate-limit budgets with time-to-reset (only shown if the session payload exposes them).
